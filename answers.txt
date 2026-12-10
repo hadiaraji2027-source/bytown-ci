@@ -1,0 +1,3 @@
+Q1: The package job needs the test jobs to pass before building the Docker image. If one test job fails, the package job is skipped.
+Q2: Continuous Delivery requires manual approval before deploying to production, while Continuous Deployment automatically deploys changes after all checks pass.
+Q3: Jenkins can be hosted on a company's own servers, while GitHub Actions is integrated with GitHub. A company may choose Jenkins for greater control and customization.
